@@ -1,5 +1,16 @@
 # Changelog
 
+<!-- DIGEST:START -->
+
+## [radar-2026-11] Radar digest 2026-11-01 → 2026-12-01
+
+1/14 channels alive at window end.
+
+### Status changes
+- Groq Cloud (`groq`): `ok` → `auth_invalid`
+
+<!-- DIGEST:END -->
+
 ## [Unreleased]
 - Pre-publication cleanup: badges enabled, issue templates, ROADMAP, CITATION.
 
