@@ -43,9 +43,9 @@
 
 | 渠道 | 网络 | 免费方式（快照，以官方为准） | 状态 | 延迟 | 最后验证可用 (UTC) | 密钥变量 | 注册 |
 |---|---|---|---|---|---|---|---|
-| [Google AI Studio (Gemini API)](https://aistudio.google.com/) | `需国际网络` | 有永久免费层，按模型设每日/每分钟限额，适合个人体验与小规模开发 | ✅ 验证可用 | 374 ms | 2026-12-08T12:26:00Z | `GEMINI_API_KEY` | [注册](https://aistudio.google.com/apikey) |
-| [OpenRouter (:free 模型)](https://openrouter.ai/) | `需国际网络` | 带 :free 后缀的模型可免费调用（每日限额）；需注册并配置 API Key，2026-08 实测匿名调用已返回 401 | 🏷️ 模型待更新 | 144 ms | 2026-09-21T01:06:50Z | `OPENROUTER_API_KEY` | [注册](https://openrouter.ai/settings/keys) |
-| [Groq Cloud](https://groq.com/) | `需国际网络` | 开发者免费层，速率受限但长期可用；2026-08 目录以 gpt-oss/qwen/compound 系为主（llama 已下架） | 🔑 密钥无效 | 137 ms | 2026-11-25T12:27:40Z | `GROQ_API_KEY` | [注册](https://console.groq.com/keys) |
+| [Google AI Studio (Gemini API)](https://aistudio.google.com/) | `需国际网络` | 有永久免费层，按模型设每日/每分钟限额，适合个人体验与小规模开发 | ✅ 验证可用 | 429 ms | 2026-12-08T18:23:39Z | `GEMINI_API_KEY` | [注册](https://aistudio.google.com/apikey) |
+| [OpenRouter (:free 模型)](https://openrouter.ai/) | `需国际网络` | 带 :free 后缀的模型可免费调用（每日限额）；需注册并配置 API Key，2026-08 实测匿名调用已返回 401 | 🏷️ 模型待更新 | 157 ms | 2026-09-21T01:06:50Z | `OPENROUTER_API_KEY` | [注册](https://openrouter.ai/settings/keys) |
+| [Groq Cloud](https://groq.com/) | `需国际网络` | 开发者免费层，速率受限但长期可用；2026-08 目录以 gpt-oss/qwen/compound 系为主（llama 已下架） | 🔑 密钥无效 | 61 ms | 2026-11-25T12:27:40Z | `GROQ_API_KEY` | [注册](https://console.groq.com/keys) |
 | [Cerebras Inference](https://cloud.cerebras.ai/) | `需国际网络` | 免费层提供每日较大 token 配额，主打超高速推理 | ⚪ 待密钥 | — | — | `CEREBRAS_API_KEY` | [注册](https://cloud.cerebras.ai/) |
 | [Mistral La Plateforme](https://mistral.ai/) | `需国际网络` | 免费模式默认开启（无需信用卡），有限速；在 Studio 控制台创建 API Key | ⚪ 待密钥 | — | — | `MISTRAL_API_KEY` | [注册](https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key) |
 | [NVIDIA NIM (build.nvidia.com)](https://build.nvidia.com/) | `需国际网络` | 开发者计划赠送大量推理调用额度，开源模型家族齐全 | ⚪ 待密钥 | — | — | `NVIDIA_API_KEY` | [注册](https://build.nvidia.com/explore/discover) |
