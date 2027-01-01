@@ -2,6 +2,13 @@
 
 <!-- DIGEST:START -->
 
+## [radar-2026-12] Radar digest 2026-12-01 → 2027-01-01
+
+1/14 channels alive at window end.
+
+No channel changes in this window.
+
+
 ## [radar-2026-11] Radar digest 2026-11-01 → 2026-12-01
 
 1/14 channels alive at window end.
